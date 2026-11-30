@@ -15,6 +15,8 @@ This is a fast growing area so contributions of missing papers are welcome.
 
 ## News
 
+- 🎬 **Explainer video created!** [Watch it on X](https://x.com/rodonguyen/status/2125759507888497048).
+- 🎤 **Presented at ICKG 2026.** [View slides here](slides/Graph-Based%20Personalized%20Memory%20for%20LLM%20Agents%20%E2%80%94%20ICKG%202026.pdf).
 - 🎉 Our paper has been accepted to the **IEEE International Conference on Knowledge Graphs (ICKG 2026)**!
 
 ---
