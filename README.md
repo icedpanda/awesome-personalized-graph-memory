@@ -94,6 +94,7 @@ Personal assistants and memory systems that motivate long-term agent memory.
 | **Dreaming: Better Memory for ChatGPT** (OpenAI Blog'26)            | [[link]](https://openai.com/index/chatgpt-memory-dreaming/)                                             |
 | **Hermes Agent**                                                    | [[link]](https://hermes-agent.nousresearch.com/) [[code]](https://github.com/NousResearch/hermes-agent) |
 | **OpenClaw**                                                        | [[link]](https://docs.openclaw.ai/) [[code]](https://github.com/openclaw/openclaw)                      |
+| **past.dev**                                                        | [[link]](https://past.dev/)                                                                             |
 | **Supermemory**                                                     | [[link]](https://supermemory.ai/)                                                                       |
 | **Vellum Assistant: A Personal AI Assistant That Evolves With You** | [[link]](https://github.com/vellum-ai/vellum-assistant)                                                 |
 
@@ -306,6 +307,7 @@ Multi-session conversational memory under long histories.
 | **Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues** (arXiv'26)          | [[paper]](https://arxiv.org/abs/2602.01313)           |
 | **Evaluating Very Long-Term Conversational Memory of LLM Agents** (ACL'24)                     | [[paper]](https://arxiv.org/abs/2402.17753)           |
 | **Supermemory: LongMemEval - Supermemory Research** (Research report)                          | [[link]](https://supermemory.ai/research/longmemeval) |
+| **past.dev: BEAM Benchmark Results** (Research report)                                         | [[link]](https://past.dev/benchmarks) [[code]](https://github.com/pastdotdev/benchmarks)|
 | **LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory** (ICLR'25)        | [[paper]](https://arxiv.org/abs/2410.10813)           |
 | **LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues** (arXiv'26) | [[paper]](https://arxiv.org/abs/2605.12493)           |
 
