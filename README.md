@@ -96,6 +96,7 @@ Personal assistants and memory systems that motivate long-term agent memory.
 | **OpenClaw**                                                        | [[link]](https://docs.openclaw.ai/) [[code]](https://github.com/openclaw/openclaw)                      |
 | **Supermemory**                                                     | [[link]](https://supermemory.ai/)                                                                       |
 | **Vellum Assistant: A Personal AI Assistant That Evolves With You** | [[link]](https://github.com/vellum-ai/vellum-assistant)                                                 |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints. |
 
 ## Memory Representation
 
