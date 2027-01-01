@@ -191,6 +191,7 @@ Whether incoming evidence becomes persistent memory, and at what type or granula
 | **MemGuard: Preventing Memory Contamination in Long-Term Memory-Augmented Large Language Models** (arXiv'26)                   | [[paper]](https://arxiv.org/abs/2605.28009)                                                                                     |
 | **MemORAI: Memory Organization and Retrieval via Adaptive Graph Intelligence for LLM Conversational Agents** (ACL Findings'26) | [[paper]](https://arxiv.org/abs/2605.01386)                                                                                     |
 | **What Deserves Memory: Adaptive Memory Distillation for LLM Agents** (ACL'26)                                                 | [[paper]](https://arxiv.org/abs/2508.03341)                                                                                     |
+| **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction** (arXiv'26)                 | [[paper]](https://arxiv.org/abs/2611.10439)                                                                                     |
 
 ### Integration
 
